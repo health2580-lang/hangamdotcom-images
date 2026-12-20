@@ -2,7 +2,7 @@
   "repo": "health2580-lang/hangamdotcom-images",
   "folder": "images/",
   "generated": "2026-12-20",
-  "count": 34,
+  "count": 51,
   "items": [
     {
       "file": "c17_a02_d1.jpg",
@@ -421,6 +421,227 @@
       "format": "JPEG"
     },
     {
+      "file": "c19_a01_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a01_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a01_main.jpg",
+      "products": [
+        "P00000RO"
+      ],
+      "bytes": 100633,
+      "sha256": "c13c6020cd828645c439fe6c74ba024fa920321f318477bf7ab28f8061bdfad0",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a02_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a02_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a02_main.jpg",
+      "products": [
+        "P00000RP"
+      ],
+      "bytes": 136707,
+      "sha256": "b5d581fbed3639d8cd410732fcce26d6af8545db09d475747abad19c6ef67ffd",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a03_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a03_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a03_main.jpg",
+      "products": [
+        "P00000RQ"
+      ],
+      "bytes": 113612,
+      "sha256": "ac71707f9d41d785c63932458dcf6ac7ab6df29dd4a24f0e636cc4dff89cc992",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a04_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a04_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a04_main.jpg",
+      "products": [
+        "P00000RR"
+      ],
+      "bytes": 154086,
+      "sha256": "374d5ab88e7f5075be6abf929f1e21efd39d59e4365ce8543707bcc8064aaa35",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a05_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a05_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a05_main.jpg",
+      "products": [
+        "P00000RS"
+      ],
+      "bytes": 173071,
+      "sha256": "a5a3bb4d8f08c8d802d85dac29b6b2033db7bdb370a5d86073ff27c5ad02390f",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a05_sub.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a05_sub.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a05_sub.jpg",
+      "products": [
+        "P00000RS"
+      ],
+      "bytes": 200593,
+      "sha256": "a4df6715031b52480c600689d4beab2bef06aa2bb4a796375aa2e1ade0754350",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a06_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a06_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a06_main.jpg",
+      "products": [
+        "P00000RT"
+      ],
+      "bytes": 152491,
+      "sha256": "b9186f2d82bc6626452c37d39872084f6f20d02f4c7f77e9e049480868667a16",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a09_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a09_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a09_main.jpg",
+      "products": [
+        "P00000RU"
+      ],
+      "bytes": 91355,
+      "sha256": "eee49eae82e87a6476a8ceb565d7212bcf7684ed6d16175ef11d6b74a9a86267",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_a09_sub.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_a09_sub.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_a09_sub.jpg",
+      "products": [
+        "P00000RU"
+      ],
+      "bytes": 158762,
+      "sha256": "bc91410e7fcca628a7fb3c3c358bef3aa8bab9297b65c57ff10152eeda27a989",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_r01_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_r01_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_r01_main.jpg",
+      "products": [
+        "P00000RM"
+      ],
+      "bytes": 329514,
+      "sha256": "6ce2fae221ed3fc1c2a447ce028f46484f45c3ff31eed3099ac6c1866cffe456",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19_r02_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19_r02_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19_r02_main.jpg",
+      "products": [
+        "P00000RN"
+      ],
+      "bytes": 93053,
+      "sha256": "74723c0dcf2ec1d53b10ad1f8de960bd3c8836419d8b60c27596dce833dc8556",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19pm_a01_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19pm_a01_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19pm_a01_main.jpg",
+      "products": [
+        "P00000RX"
+      ],
+      "bytes": 108865,
+      "sha256": "a307acf577faa6a52dcaf3cac078a6bfafff8bf38b31c53a819d0651f02686c9",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19pm_a05_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19pm_a05_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19pm_a05_main.jpg",
+      "products": [
+        "P00000RY"
+      ],
+      "bytes": 137894,
+      "sha256": "179d7084fbf4ec336b91694147415bca974d6680d01492d310db53dc86f67df8",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19pm_a06_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19pm_a06_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19pm_a06_main.jpg",
+      "products": [
+        "P00000RZ"
+      ],
+      "bytes": 182202,
+      "sha256": "97e1b721124e664807a3bfd5d74845368683dfead6fb87342b513d968ddabdc2",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19pm_a08_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19pm_a08_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19pm_a08_main.jpg",
+      "products": [
+        "P00000SA"
+      ],
+      "bytes": 142864,
+      "sha256": "51f130384cbd6988ddddbb6ff5b330daee6ae68e294416c53b0b7a768680c19d",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19pm_r01_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19pm_r01_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19pm_r01_main.jpg",
+      "products": [
+        "P00000RV"
+      ],
+      "bytes": 147522,
+      "sha256": "1c2144427269be1c193c65d2d6ac67141b767ba9fd8f29fe85a32923cebbbc11",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
+      "file": "c19pm_r03_main.jpg",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/c19pm_r03_main.jpg",
+      "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/web/product/big/c19pm_r03_main.jpg",
+      "products": [
+        "P00000RW"
+      ],
+      "bytes": 208912,
+      "sha256": "edfd1bed9e98587fb344805d43ae5ea9e1d8e263bda2a0cf92a781eb39ccb948",
+      "width": 1000,
+      "height": 1000,
+      "format": "JPEG"
+    },
+    {
       "file": "d001.jpg",
       "cdn_url": "https://cdn.jsdelivr.net/gh/health2580-lang/hangamdotcom-images@main/images/d001.jpg",
       "original_url": "https://ecimg.cafe24img.com/pg3670b28046937081/hangamdotcom/d001.jpg",
@@ -492,5 +713,6 @@
       "height": 925,
       "format": "PNG"
     }
-  ]
+  ],
+  "scope": "P00000QO~RL 24건 + P00000RM~SA 15건"
 }
